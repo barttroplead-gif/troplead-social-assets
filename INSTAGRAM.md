@@ -1,0 +1,47 @@
+# Instagram @trop_lead – instrukcja dla świeżej sesji
+
+Wszystko, czego potrzebuje nowa sesja, żeby publikować i planować posty bez historii poprzednich rozmów.
+Zasady wspólne dla wszystkich sesji TropLead są w Mózgu: arkusz „TropLead – Baza (serce)”
+(ID `1Vdqla2AyfxBkw0Ayu7oXwjZpbGD9zb9A9AEytcA_pbA`), zakładka „Ściąga” (wiersz „Instagram”, „Darmowa próbka”,
+„Słowo lead”, „Nic zmyślonego”). Ściąga ma pierwszeństwo przed tym plikiem.
+
+## Publikacja jednego posta
+
+```bash
+git clone https://github.com/barttroplead-gif/troplead-social-assets /home/user/troplead-social-assets  # jeśli brak
+cd /home/user/troplead-social-assets && git pull
+python3 publish.py 2026-wNN pX
+```
+
+- `publish.py` czyta `2026-wNN/posts.json`. Post z polem `reel` idzie jako Rolka (MP4), z kilkoma obrazami bez `reel` jako karuzela, z jednym obrazem jako zdjęcie.
+- Token Meta wstrzykuje proxy środowiska (sekret dla graph.facebook.com). Konto IG: `17841428078997838`.
+- Obrazy i MP4 muszą być wypchnięte do GitHuba przed publikacją (Instagram pobiera je z raw.githubusercontent.com).
+- **Błąd HTTP 500 z media_publish:** post często i tak wychodzi. Przed ponowną próbą sprawdź ostatnie posty:
+  `python3 -c "import publish;print(publish.call('GET',publish.IG_USER+'/media',fields='timestamp,permalink',limit=3))"`
+- API nie usuwa postów, nie daje statystyk zasięgu, nie dodaje muzyki do karuzel (P-379).
+
+## Zasady treści (P-382, P-378, Ściąga)
+
+- Pn–pt o 8:00 (07:00 UTC zimą). Format na zmianę: rolka / karuzela. Język na zmianę: PL / EN (cały post w jednym języku).
+- Rolki: natywnie 1080×1920 (`tall()` w `tools/render_lib.js`), za każdym razem **inna muzyka**: `python3 tools/reel.py OUT.mp4 --music N IMG` (presety 0–5, rotuj, zapisz `music` w posts.json).
+- Karuzele: 3 slajdy 1080×1350, bez muzyki.
+- Styl „mieszanka”: zdjęcie z Pexels (po ID, obejrzyj podgląd, bez cudzych marek) + realistyczny podgląd produktu (arkusz, mail, tabela); dane kontaktowe rozmyte i podpisane jako przykład. Zero „typowych obrazków AI” (plakaty z hasłami, rysunkowe postacie, ozdobne ikony).
+- Jedyny kontakt info@troplead.com. CTA: przykład dopiero po krótkiej rozmowie („Chcesz najpierw zobaczyć przykład? Umówmy krótką rozmowę: info@troplead.com” / „Want to see an example first? Let's have a short call: info@troplead.com”). Język klienta: „firmy pasujące do oferty”, „osoba decyzyjna”, „nowi klienci” zamiast „lead”.
+- Liczby tylko z GUS (ssgk.stat.gov.pl/Handel_zagraniczny.html) ze źródłem i datą publikacji. Posty z danymi GUS działały najlepiej.
+- Tylko Instagram: nie ruszamy Facebooka ani troplead.com, nie komentujemy i nie lajkujemy cudzych postów.
+
+## Tworzenie tygodnia
+
+1. Skopiuj `2026-w50/graphics.js` do `2026-wNN/graphics.js` i zmień treści (helpery z `tools/render_lib.js`).
+2. `PHOTO_CACHE=/tmp/troplead-photos NODE_PATH=$(npm root -g) node 2026-wNN/graphics.js OUT_DIR` → PNG; zapisz jako JPG w `2026-wNN/`.
+3. Rolki przez `tools/reel.py`, opisy w `2026-wNN/posts.json` (pola: date, images, reel, music, lang, format, caption).
+4. `git add -A && git commit && git push` (jeśli push odmówi, dołącz repo narzędziem add_repo z dostępem push).
+
+## Stan rotacji (aktualizuj po każdym tygodniu)
+
+- Ostatni zaplanowany post: 11.12.2026 rolka EN (2026-w50 p5, muzyka 4).
+- Następny tydzień (14–18.12) zaczyna się od **karuzeli PL**, potem rolka EN itd.
+- Muzyka ostatnio: w49 0, 1; w50 2, 3, 4 → następna rolka: **5**, potem 0, 1, …
+- Zdjęcia Pexels już użyte (można powtarzać, ale z umiarem): 36652842 (port), 13008066 (kolejka ciężarówek), 21367059 (dłonie przy laptopie),
+  7718881 (laptop z góry), 8640097 (notatki), 5908723 (biurko), 5971258 (pisanie na laptopie), 279645 (tapicer), 12899130 (laptop).
+  Odrzucone: 16325212 (widoczne logo ciężarówek), 22730367 (logo MSC).
