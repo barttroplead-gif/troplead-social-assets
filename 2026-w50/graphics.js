@@ -55,7 +55,7 @@ const p4_3 = cta('Wiesz już, ilu potrzebujesz?', 'Znajdziemy te kontakty.');
 // Fri EN reel: brief before Christmas
 const p5 = tall(page(`${photo(8640097, 'center 40%', 680)}${shade(680)}
  ${lightHead('Plan January now', 'Send your brief before Christmas.')}
- ${notes('left:72px;top:450px;width:936px', 'january_plan.txt', ['Tell us your industry, countries and the job title you sell to.', 'Get a free sample lead and check it yourself.', 'Start January with a ready list, not a blank page.'])}
+ ${notes('left:72px;top:450px;width:936px', 'january_plan.txt', ['Tell us your industry, countries and the job title you sell to.', 'After a short call, you get one sample company with its decision-maker to check.', 'Start January with a ready list of matching companies.'])}
  ${foot('info@troplead.com')}`));
 
 L.render({ p1en_t: p1, p2_1, p2_2, p2_3, p3en_t: p3, p4_1, p4_2, p4_3, p5en_t: p5 }, process.argv[2]);
