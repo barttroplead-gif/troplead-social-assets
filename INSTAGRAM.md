@@ -45,3 +45,8 @@ python3 publish.py 2026-wNN pX
 - Zdjęcia Pexels już użyte (można powtarzać, ale z umiarem): 36652842 (port), 13008066 (kolejka ciężarówek), 21367059 (dłonie przy laptopie),
   7718881 (laptop z góry), 8640097 (notatki), 5908723 (biurko), 5971258 (pisanie na laptopie), 279645 (tapicer), 12899130 (laptop).
   Odrzucone: 16325212 (widoczne logo ciężarówek), 22730367 (logo MSC).
+
+## Zadania planujące (od 6.12.2026)
+
+- Plan tygodnia: zadanie Barta „Insta Tańsza Wersja” (trig_01QPXEaB9iJCG63an5FpFByT), pt 13:45 Warszawa, nowa sesja, z konektorem Google Sheets (Mózg).
+- Stare zadanie bez Mózgu (trig_01QyR7aGHsg2gWTE9AUioRC7, 13:43) wyłączone, nie usuwać.
