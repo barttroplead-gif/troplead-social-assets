@@ -22,7 +22,7 @@ python3 publish.py 2026-wNN pX
 
 ## Zasady treści (P-382, P-378, Ściąga)
 
-- Pn–pt o 8:00 (07:00 UTC zimą). Format na zmianę: rolka / karuzela. Język na zmianę: PL / EN (cały post w jednym języku).
+- Pn–sob o 8:00 (07:00 UTC zimą), od 14.12.2026 (decyzja Barta 12.12). Numeracja w posts.json: p1 = poniedziałek … p6 = sobota (sobota lżejsza, bez oferty). Format na zmianę: rolka / karuzela. Język na zmianę: PL / EN (cały post w jednym języku).
 - Rolki: natywnie 1080×1920 (`tall()` w `tools/render_lib.js`), za każdym razem **inna muzyka**: `python3 tools/reel.py OUT.mp4 --music N IMG` (presety 0–5, rotuj, zapisz `music` w posts.json).
 - Karuzele: 3 slajdy 1080×1350, bez muzyki.
 - Styl „mieszanka”: zdjęcie z Pexels (po ID, obejrzyj podgląd, bez cudzych marek) + realistyczny podgląd produktu (arkusz, mail, tabela); dane kontaktowe rozmyte i podpisane jako przykład. Zero „typowych obrazków AI” (plakaty z hasłami, rysunkowe postacie, ozdobne ikony).
@@ -39,9 +39,10 @@ python3 publish.py 2026-wNN pX
 
 ## Stan rotacji (aktualizuj po każdym tygodniu)
 
-- Ostatni zaplanowany post: 11.12.2026 rolka EN (2026-w50 p5, muzyka 4).
-- Następny tydzień (14–18.12) zaczyna się od **karuzeli PL**, potem rolka EN itd.
-- Muzyka ostatnio: w49 0, 1; w50 2, 3, 4 → następna rolka: **5**, potem 0, 1, …
+- Ostatni zaplanowany post: 19.12.2026 rolka EN (2026-w51 p6, muzyka 1, sobota).
+- 2026-w51 zrobiony bez zdjęć Pexels i bez danych GUS (sesja bez dostępu) – grafiki tekstowe, granatowy pas zamiast zdjęcia w rolkach.
+- Następny tydzień (21–26.12) zaczyna się od **karuzeli PL**, potem rolka EN itd. (p1–p6, pn–sob). Uwaga: 24–26.12 święta – lżejsze posty.
+- Muzyka ostatnio: w50 2, 3, 4; w51 5, 0, 1 → następna rolka: **2**, potem 3, 4, …
 - Zdjęcia Pexels już użyte (można powtarzać, ale z umiarem): 36652842 (port), 13008066 (kolejka ciężarówek), 21367059 (dłonie przy laptopie),
   7718881 (laptop z góry), 8640097 (notatki), 5908723 (biurko), 5971258 (pisanie na laptopie), 279645 (tapicer), 12899130 (laptop).
   Odrzucone: 16325212 (widoczne logo ciężarówek), 22730367 (logo MSC).
