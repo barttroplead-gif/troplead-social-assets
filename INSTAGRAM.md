@@ -28,7 +28,7 @@ python3 publish.py 2026-wNN pX
 - Styl „mieszanka”: zdjęcie z Pexels (po ID, obejrzyj podgląd, bez cudzych marek) + realistyczny podgląd produktu (arkusz, mail, tabela); dane kontaktowe rozmyte i podpisane jako przykład. Zero „typowych obrazków AI” (plakaty z hasłami, rysunkowe postacie, ozdobne ikony).
 - Jedyny kontakt info@troplead.com. CTA: przykład dopiero po krótkiej rozmowie („Chcesz najpierw zobaczyć przykład? Umówmy krótką rozmowę: info@troplead.com” / „Want to see an example first? Let's have a short call: info@troplead.com”). Język klienta: „firmy pasujące do oferty”, „osoba decyzyjna”, „nowi klienci” zamiast „lead”.
 - Liczby tylko z GUS (ssgk.stat.gov.pl/Handel_zagraniczny.html) ze źródłem i datą publikacji. Posty z danymi GUS działały najlepiej.
-- Tylko Instagram: nie ruszamy Facebooka ani troplead.com, nie komentujemy i nie lajkujemy cudzych postów.
+- Od 12.12.2026 ten sam post idzie też na stronę FB „Trop Lead“ (ID 1489834747545478) przez `python3 publish_fb.py 2026-wNN pX` (sprawdzenie: `--last`). Na FB tylko strona Trop Lead: nie komentujemy, nie lajkujemy, nie udostępniamy cudzych postów ani w grupach. troplead.com nie ruszamy.
 
 ## Tworzenie tygodnia
 
