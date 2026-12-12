@@ -40,12 +40,15 @@ python3 publish.py 2026-wNN pX
 ## Stan rotacji (aktualizuj po każdym tygodniu)
 
 - Ostatni zaplanowany post: 19.12.2026 rolka EN (2026-w51 p6, muzyka 1, sobota).
-- 2026-w51 zrobiony bez zdjęć Pexels i bez danych GUS (sesja bez dostępu) – grafiki tekstowe, granatowy pas zamiast zdjęcia w rolkach.
+- 2026-w51 przerobiony 12.12 na styl ze zdjęciami
 - Następny tydzień (21–26.12) zaczyna się od **karuzeli PL**, potem rolka EN itd. (p1–p6, pn–sob). Uwaga: 24–26.12 święta – lżejsze posty.
 - Muzyka ostatnio: w50 2, 3, 4; w51 5, 0, 1 → następna rolka: **2**, potem 3, 4, …
 - Zdjęcia Pexels już użyte (można powtarzać, ale z umiarem): 36652842 (port), 13008066 (kolejka ciężarówek), 21367059 (dłonie przy laptopie),
-  7718881 (laptop z góry), 8640097 (notatki), 5908723 (biurko), 5971258 (pisanie na laptopie), 279645 (tapicer), 12899130 (laptop).
-  Odrzucone: 16325212 (widoczne logo ciężarówek), 22730367 (logo MSC).
+  7718881 (laptop z góry), 8640097 (notatki), 5908723 (biurko), 5971258 (pisanie na laptopie), 279645 (tapicer), 12899130 (laptop),
+  5520286 (rozmowa dwóch osób przy stole), 10041247 (rozmowa przy stole w biurze), 7255775 (pisanie na laptopie, bok), 5386483 (notatki przy laptopie),
+  12899117 (spotkanie przy stole z laptopami), 5124870 (planer na biurku).
+  Odrzucone: 16325212 (widoczne logo ciężarówek), 22730367 (logo MSC), 35138560 (targi, czytelne nazwy stoisk), 36522033 (targi, logo CRRC),
+  8518647 (logo na kubku), 7688118 (napis „strategy”).
 
 ## Zadania planujące (od 6.12.2026)
 
