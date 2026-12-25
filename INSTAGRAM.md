@@ -39,17 +39,21 @@ python3 publish.py 2026-wNN pX
 
 ## Stan rotacji (aktualizuj po każdym tygodniu)
 
-- Ostatni zaplanowany post: 26.12.2026 rolka EN (2026-w52 p6, muzyka 4, sobota).
+- Ostatni zaplanowany post: 2.01.2027 rolka EN (2026-w53 p6, muzyka 1, sobota).
 - 2026-w52 przygotowany 21.12 ręcznie (piątkowe zadanie 18.12 nie ruszyło: limit użycia); p1 opublikowany 21.12 po 8:00. 24–26.12 posty świąteczne bez oferty.
-- Następny tydzień (28.12–2.01) zaczyna się od **karuzeli PL**, potem rolka EN itd. (p1–p6, pn–sob). Uwaga: 1.01 święto – lżejszy post.
-- Muzyka ostatnio: w51 5, 0, 1; w52 2, 3, 4 → następna rolka: **5**, potem 0, 1, …
+- 2026-w53 (28.12–2.01; tydzień ISO 53, folder 2026-w53 także dla 1–2.01.2027) przygotowany 25.12 przez piątkowe zadanie. p1 i p2: dane GUS I–X 2026 (publikacja 23.12.2026); 31.12 i 1.01 lżejsze, bez oferty.
+- Następny tydzień (4–9.01.2027, folder 2027-w01) zaczyna się od **karuzeli PL**, potem rolka EN itd. (p1–p6, pn–sob). Uwaga: 6.01 święto (Trzech Króli) – lżejszy post.
+- Muzyka ostatnio: w52 2, 3, 4; w53 5, 0, 1 → następna rolka: **2**, potem 3, 4, …
 - Zdjęcia Pexels już użyte (można powtarzać, ale z umiarem): 36652842 (port), 13008066 (kolejka ciężarówek), 21367059 (dłonie przy laptopie),
   7718881 (laptop z góry), 8640097 (notatki), 5908723 (biurko), 5971258 (pisanie na laptopie), 279645 (tapicer), 12899130 (laptop),
   5520286 (rozmowa dwóch osób przy stole), 10041247 (rozmowa przy stole w biurze), 7255775 (pisanie na laptopie, bok), 5386483 (notatki przy laptopie),
   12899117 (spotkanie przy stole z laptopami), 5124870 (planer na biurku), 36733323 (spotkanie w jasnym biurze), 4963359 (uścisk dłoni, ulica), 9490632 (uścisk dłoni, granat),
-  6400366 (świąteczny stroik przy laptopie), 6400304 (biuro przy choince), 6405887 (biurko z napisem Happy New Year).
+  6400366 (świąteczny stroik przy laptopie), 6400304 (biuro przy choince), 6405887 (biurko z napisem Happy New Year),
+  3063470 (kontenery w porcie z góry), 12706241 (puste regały magazynu), 8472576 (pisanie na laptopie, jasne biurko), 461069 (notatki w pustym zeszycie),
+  10696567 (zimne ognie i kieliszki), 33000968 (kubek przy laptopie).
   Odrzucone: 7644144 (białe tło żaluzji, nieczytelny nagłówek), 16325212 (widoczne logo ciężarówek), 22730367 (logo MSC), 35138560 (targi, czytelne nazwy stoisk), 36522033 (targi, logo CRRC),
-  8518647 (logo na kubku), 7688118 (napis „strategy”).
+  8518647 (logo na kubku), 7688118 (napis „strategy”), 33350398 (logo na długopisie), 6862851 (czytelne notatki w kalendarzu),
+  1267329 (logo wózka widłowego), 8937364 (logo na laptopie), 19419469 (czytelny ekran).
 
 ## Zadania planujące (od 6.12.2026)
 
